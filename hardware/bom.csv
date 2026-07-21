@@ -1,0 +1,19 @@
+Reference,Quantity,Part,Value,Notes
+U1,1,LM317,-,Adjustable positive regulator (3-terminal)
+U2,1,LM337,-,Adjustable negative regulator (3-terminal)
+T1,1,Transformer,230V / 2x15V 1A 30VA,Center-tapped secondary
+BR1,1,Bridge rectifier,-,Full-bridge
+F1,1,Fuse,1A,Mains input
+SW1,1,Rotary switch,6-position,Voltage selection
+C1-C4,4,Electrolytic capacitor,3300uF 35V,Main reservoir / filtering
+C5-C6,2,Electrolytic capacitor,10uF 50V,Regulator output
+C7-C8,2,Capacitor,1uF 50V,Regulator input/adjust
+D1-D4,4,Diode,1N4007,Protection
+R1-R6,6,Resistor,4k7,-
+R7-R8,2,Resistor,220R,Regulator programming (ADJ)
+RV1-RV4,4,Trimmer,5k,Voltage set (per rail/position)
+RV5-RV6,2,Trimmer,2k,Voltage set
+RV7-RV10,4,Trimmer,1k,Voltage set
+J1,1,Screw terminal,3-pin,-
+-,-,Banana plugs,-,Positive (right) / negative (left) / common ground
+-,-,Miscellaneous,-,Enclosure, wiring, heatsinks, hardware
