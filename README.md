@@ -100,7 +100,7 @@ common ground.
 
 | Front | Back | Internals |
 |-------|------|-----------|
-| ![front](https://github.com/user-attachments/assets/38817c05-310c-4ecb-990f-10b74d49918a) | ![back](https://github.com/user-attachments/assets/e6bc6e73-cf34-4ea5-93a9-bd5b19153cfc) | ![internals](https://github.com/user-attachments/assets/04c096a7-7d34-4858-b938-d29e984c5842) |
+| ![front](docs/images/unit_front.jpeg) | ![back](docs/images/unit_back.jpeg) | ![internals](docs/images/unit_internals.jpeg) |
 
 ## Measurements
 
@@ -108,11 +108,11 @@ Scope captures of each regulated output:
 
 | 3.3 V | 5 V | 9 V |
 |-------|-----|-----|
-| ![3v3](https://github.com/user-attachments/assets/ac3ea6f9-8759-431c-86a3-2de45f4c9376) | ![5v](https://github.com/user-attachments/assets/e658c0e2-6131-45ad-adc9-24d5a72e72d0) | ![9v](https://github.com/user-attachments/assets/d7846ea5-f626-49a8-92ac-7d35f545d6a9) |
+| ![3v3](docs/images/measurement_3v3.jpeg) | ![5v](docs/images/measurement_5v.jpeg) | ![9v](docs/images/measurement_9v.jpeg) |
 
 | 12 V | 15 V | 24 V |
 |------|------|------|
-| ![12v](https://github.com/user-attachments/assets/2996dac0-f678-4bc2-b09c-6b95888d5b61) | ![15v](https://github.com/user-attachments/assets/e3ca93c0-4cf3-4bf4-b957-d56185cff292) | ![24v](https://github.com/user-attachments/assets/0f5d545e-dfbd-4065-95a0-0c13ca437e04) |
+| ![12v](docs/images/measurement_12v.jpeg) | ![15v](docs/images/measurement_15v.jpeg) | ![24v](docs/images/measurement_24v.jpeg) |
 
 ## Troubleshooting
 
