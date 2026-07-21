@@ -9,7 +9,7 @@ regulator pair. A six-position rotary switch selects **±3.3 V / 5 V / 9 V /
 on the right supply the positive rail, those on the left the negative rail, and
 both share a common ground.
 
-![Dual rail power supply — board](docs/images/board_front.jpeg)
+![Dual rail power supply — board](docs/images/unit_front.jpeg)
 
 ## Features
 
