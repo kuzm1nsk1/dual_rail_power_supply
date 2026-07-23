@@ -43,10 +43,10 @@ Key components (full list in [hardware/bom.csv](hardware/bom.csv)):
 | U1 | 1 | LM317 | Adjustable positive regulator |
 | U2 | 1 | LM337 | Adjustable negative regulator |
 | T1 | 1 | Transformer | 230 V / 2×15 V, 1 A, 30 VA |
-| BR1 | 1 | Bridge rectifier | Full-bridge |
-| C1–C4 | 4 | Electrolytic | 3300 µF / 35 V |
-| C5–C6 | 2 | Electrolytic | 10 µF / 50 V |
-| C7–C8 | 2 | Capacitor | 1 µF / 50 V |
+| D5 | 1 | Bridge rectifier | Full-bridge |
+| C6–C9 | 4 | Electrolytic | 3300 µF / 35 V |
+| C2,C4 | 2 | Electrolytic | 10 µF / 50 V |
+| C3,C5 | 2 | Capacitor | 1 µF / 50 V |
 | D1–D4 | 4 | Diode | 1N4007 |
 | SW1 | 1 | Rotary switch | 6-position |
 | F1 | 1 | Fuse | 1 A |
